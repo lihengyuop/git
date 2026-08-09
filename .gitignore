@@ -1,6 +1,7 @@
 # Environment variables
 .env
 .env.local
+node_modules/
 .env.*.local
 
 # OS generated files
